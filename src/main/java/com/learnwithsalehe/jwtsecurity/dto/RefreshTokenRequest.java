@@ -1,4 +1,4 @@
-package com.learnwithiftekhar.jwtsecurity.dto;
+package com.learnwithsalehe.jwtsecurity.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

@@ -1,4 +1,4 @@
-package com.learnwithiftekhar.jwtsecurity.model;
+package com.learnwithsalehe.jwtsecurity.model;
 
 public enum Role {
     ROLE_USER,

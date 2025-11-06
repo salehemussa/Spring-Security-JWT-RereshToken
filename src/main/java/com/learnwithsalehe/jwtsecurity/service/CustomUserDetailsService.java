@@ -1,7 +1,5 @@
-package com.learnwithiftekhar.jwtsecurity.service;
+package com.learnwithsalehe.jwtsecurity.service;
 
-import com.learnwithiftekhar.jwtsecurity.model.User;
-import com.learnwithiftekhar.jwtsecurity.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
@@ -9,6 +7,9 @@ import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
+
+import com.learnwithsalehe.jwtsecurity.model.User;
+import com.learnwithsalehe.jwtsecurity.repository.UserRepository;
 
 import java.util.Collection;
 import java.util.List;

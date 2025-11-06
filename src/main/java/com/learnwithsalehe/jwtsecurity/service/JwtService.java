@@ -1,6 +1,5 @@
-package com.learnwithiftekhar.jwtsecurity.service;
+package com.learnwithsalehe.jwtsecurity.service;
 
-import com.learnwithiftekhar.jwtsecurity.dto.TokenPair;
 import io.jsonwebtoken.*;
 import io.jsonwebtoken.io.Decoders;
 import io.jsonwebtoken.security.Keys;
@@ -10,6 +9,8 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.stereotype.Service;
+
+import com.learnwithsalehe.jwtsecurity.dto.TokenPair;
 
 import javax.crypto.SecretKey;
 import java.util.Date;

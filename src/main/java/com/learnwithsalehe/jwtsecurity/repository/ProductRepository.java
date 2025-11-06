@@ -1,7 +1,8 @@
-package com.learnwithiftekhar.jwtsecurity.repository;
+package com.learnwithsalehe.jwtsecurity.repository;
 
-import com.learnwithiftekhar.jwtsecurity.model.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.learnwithsalehe.jwtsecurity.model.Product;
 
 public interface ProductRepository extends JpaRepository<Product, Long> {
 }

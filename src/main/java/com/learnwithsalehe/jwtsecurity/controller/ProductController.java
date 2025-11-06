@@ -1,12 +1,13 @@
-package com.learnwithiftekhar.jwtsecurity.controller;
+package com.learnwithsalehe.jwtsecurity.controller;
 
-import com.learnwithiftekhar.jwtsecurity.model.Product;
-import com.learnwithiftekhar.jwtsecurity.service.ProductService;
 import jakarta.validation.Valid;
 import lombok.AllArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
+
+import com.learnwithsalehe.jwtsecurity.model.Product;
+import com.learnwithsalehe.jwtsecurity.service.ProductService;
 
 @RestController
 @RequestMapping("/api/products")

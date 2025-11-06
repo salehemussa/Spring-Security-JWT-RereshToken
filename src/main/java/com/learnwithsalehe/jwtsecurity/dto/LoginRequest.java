@@ -1,4 +1,4 @@
-package com.learnwithiftekhar.jwtsecurity.dto;
+package com.learnwithsalehe.jwtsecurity.dto;
 
 import jakarta.validation.constraints.NotBlank;
 import lombok.AllArgsConstructor;

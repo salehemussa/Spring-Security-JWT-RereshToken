@@ -1,10 +1,5 @@
-package com.learnwithiftekhar.jwtsecurity.controller;
+package com.learnwithsalehe.jwtsecurity.controller;
 
-import com.learnwithiftekhar.jwtsecurity.dto.LoginRequest;
-import com.learnwithiftekhar.jwtsecurity.dto.RefreshTokenRequest;
-import com.learnwithiftekhar.jwtsecurity.dto.RegisterRequest;
-import com.learnwithiftekhar.jwtsecurity.dto.TokenPair;
-import com.learnwithiftekhar.jwtsecurity.service.AuthService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
@@ -12,6 +7,12 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+
+import com.learnwithsalehe.jwtsecurity.dto.LoginRequest;
+import com.learnwithsalehe.jwtsecurity.dto.RefreshTokenRequest;
+import com.learnwithsalehe.jwtsecurity.dto.RegisterRequest;
+import com.learnwithsalehe.jwtsecurity.dto.TokenPair;
+import com.learnwithsalehe.jwtsecurity.service.AuthService;
 
 @RestController
 @RequestMapping("/api/auth")

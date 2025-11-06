@@ -1,4 +1,4 @@
-package com.learnwithiftekhar.jwtsecurity;
+package com.learnwithsalehe.jwtsecurity;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

@@ -34,7 +34,7 @@ This project demonstrates a secure REST API built with Spring Boot, utilizing JS
 
 2.  **Clone the repository:**
     ```bash
-    git clone https://github.com/learnwithiftekhar/Spring-Security-JWT
+    git clone https://github.com/salehemussa/Spring-Security-JWT
     cd Spring-Security-JWT
     ```
 
@@ -69,8 +69,8 @@ This project demonstrates a secure REST API built with Spring Boot, utilizing JS
     *   Request Body:
         ```json
         {
-          "username": "newuser",
-          "password": "newpassword",
+          "username": "saleh",
+          "password": "12345678",
           "role": "ROLE_USER"
         }
         ```
@@ -82,8 +82,8 @@ This project demonstrates a secure REST API built with Spring Boot, utilizing JS
     *   Request Body:
         ```json
         {
-          "username": "existinguser",
-          "password": "userpassword"
+          "username": "saleh",
+          "password": "12345678"
         }
         ```
 

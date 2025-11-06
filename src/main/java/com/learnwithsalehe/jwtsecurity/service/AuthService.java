@@ -1,11 +1,5 @@
-package com.learnwithiftekhar.jwtsecurity.service;
+package com.learnwithsalehe.jwtsecurity.service;
 
-import com.learnwithiftekhar.jwtsecurity.dto.LoginRequest;
-import com.learnwithiftekhar.jwtsecurity.dto.RefreshTokenRequest;
-import com.learnwithiftekhar.jwtsecurity.dto.RegisterRequest;
-import com.learnwithiftekhar.jwtsecurity.dto.TokenPair;
-import com.learnwithiftekhar.jwtsecurity.model.User;
-import com.learnwithiftekhar.jwtsecurity.repository.UserRepository;
 import jakarta.transaction.Transactional;
 import jakarta.validation.Valid;
 import lombok.AllArgsConstructor;
@@ -17,6 +11,13 @@ import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
+
+import com.learnwithsalehe.jwtsecurity.dto.LoginRequest;
+import com.learnwithsalehe.jwtsecurity.dto.RefreshTokenRequest;
+import com.learnwithsalehe.jwtsecurity.dto.RegisterRequest;
+import com.learnwithsalehe.jwtsecurity.dto.TokenPair;
+import com.learnwithsalehe.jwtsecurity.model.User;
+import com.learnwithsalehe.jwtsecurity.repository.UserRepository;
 
 @Service
 @AllArgsConstructor

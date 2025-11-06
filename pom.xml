@@ -8,7 +8,7 @@
         <version>3.4.3</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>com.learnwithiftekhar</groupId>
+    <groupId>com.learnwithsalehe</groupId>
     <artifactId>jwt-security</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>jwt-security</name>

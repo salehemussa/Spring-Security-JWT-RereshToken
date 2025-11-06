@@ -1,4 +1,4 @@
-package com.learnwithiftekhar.jwtsecurity.model;
+package com.learnwithsalehe.jwtsecurity.model;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotNull;

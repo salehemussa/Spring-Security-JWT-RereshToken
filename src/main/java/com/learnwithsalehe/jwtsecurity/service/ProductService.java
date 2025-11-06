@@ -1,9 +1,10 @@
-package com.learnwithiftekhar.jwtsecurity.service;
+package com.learnwithsalehe.jwtsecurity.service;
 
-import com.learnwithiftekhar.jwtsecurity.model.Product;
-import com.learnwithiftekhar.jwtsecurity.repository.ProductRepository;
 import lombok.AllArgsConstructor;
 import org.springframework.stereotype.Service;
+
+import com.learnwithsalehe.jwtsecurity.model.Product;
+import com.learnwithsalehe.jwtsecurity.repository.ProductRepository;
 
 import java.util.List;
 import java.util.Optional;

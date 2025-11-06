@@ -1,6 +1,7 @@
-package com.learnwithiftekhar.jwtsecurity.dto;
+package com.learnwithsalehe.jwtsecurity.dto;
 
-import com.learnwithiftekhar.jwtsecurity.model.Role;
+import com.learnwithsalehe.jwtsecurity.model.Role;
+
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 import lombok.AllArgsConstructor;

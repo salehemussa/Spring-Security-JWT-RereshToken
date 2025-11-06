@@ -1,7 +1,8 @@
-package com.learnwithiftekhar.jwtsecurity.repository;
+package com.learnwithsalehe.jwtsecurity.repository;
 
-import com.learnwithiftekhar.jwtsecurity.model.User;
 import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.learnwithsalehe.jwtsecurity.model.User;
 
 import java.util.Optional;
 
